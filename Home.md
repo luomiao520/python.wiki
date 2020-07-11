@@ -1,5 +1,6 @@
 Welcome to the python wiki!
 homebrew——下载管理软件
+安装库的时候，可以在github上找别人的经验
 awk两数相和：
 Awk: 统计数据
 Vector 容器，vector（string)创建一个容器，容器的元素是string。
